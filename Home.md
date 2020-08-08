@@ -12,10 +12,3 @@ Developers commit any changes from their working copy to their local, private re
 
 Again, in simple terms:  git shared repository <-> git private repository <-> working copy 
 
-
-Git's additional layer of having a local, private repository between the shared repository and the working copy is the first 
-
-Developers can then commit any changes from their working copy back their, local private repository. To make changes in the shared repository, developers then "push" their changes directly from their local, private repository to the shared repository.
-1. if the developer does not have permission to "push" changes directly to the shared repository, they can either
-    1. request one of the owners of the shared repository to "pull" changes from the developer's private repository to the shared repository.  This is known as a "pull request"
-    2. send a patch to one of the owners of the share repository, and ask the shared repository owner to merge the patch into the shared repository 
