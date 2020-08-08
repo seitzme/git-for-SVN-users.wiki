@@ -12,7 +12,6 @@ git: shared repository <-> private repository <-> working copy
 
 1. You can track your code changes, even if you don't currently have write access to the shared repository.
 1. Committing changes to your local repository is much faster than committing changes over the internet to a shared repository. So you can quickly make several commit changes to your local repository during testing, and then periodically push your updates to the shared repository.
-1. You can create local branches without cluttering the shared repository
 
 ## What if I just want to commit directly to the shared repository, without creating a local repository?
 
@@ -44,10 +43,16 @@ The "git clone" command will create both a private repository and a working copy
 * SVN: svn delete foo.cs
 * git: git rm foo.cs
 
-# Committing changes
+# Update working copy from shared repository
+* SVN: svn update
+* git: 
+    * Step 1, commit working copy changes to your local private repository: git commit -a -m "change msg"
+    * Step 2, pull the latest changes from the shared repository: git pull
+
+# Commit changes to shared repository
 * SVN: svn commit -m "My Descriptive Log Message"
 * git: 
-    * Step 1, commit to local private repository:  git commit -a -m "My Descriptive Log Message"
+    * Step 1, commit working copy changes to local private repository:  git commit -a -m "My Descriptive Log Message"
     * Step 2, push changes from local private repository to shared repository:  git push
 
 As mentioned earlier, git allows a developer to commit multiple changes to the local private repository before pushing changes to the shared repository:
