@@ -7,7 +7,7 @@ Subversion uses just a single, shared repository for each project.  All changes 
 Git has a different approach. In addition to the shared repository, each developer also has their own local, private repository (plus a working copy).  Developers commit changes from their working copy to their local, private repository.  Then they push changes from their local, private repository to the shared repository.
 
 In simple terms:  
-SVN: shared repository <-> working copy
+SVN: shared repository <-> working copy<br>
 git: shared repository <-> private repository <-> working copy 
 
 ## Why does git add private repositories?
@@ -22,43 +22,42 @@ TBD
 
 # Creating a working copy
 
-SVN:  svn checkout https://svn.example.com/repos/MyRepo/MyProject/trunk MyWorkingCopy
-git:  git clone https://svn.example.com/repos/MyRepo/MyProject -b master MyWorkingCopy
+* SVN:  svn checkout https://svn.example.com/repos/MyRepo/MyProject/trunk MyWorkingCopy
+* git:  git clone https://svn.example.com/repos/MyRepo/MyProject -b master MyWorkingCopy
 
 The "git clone" command will create both a private repository and a working copy for the developer. In git, the primary development branch is normally called "master" rather than "trunk". (Note: some git repositories may choose a name other than "master" for the primary development branch).
 
 ## Adding new files or directory to the working copy
 
-SVN: svn add foo.cs
-git: git add foo.cs
+* SVN: svn add foo.cs<br>
+* git: git add foo.cs
 
 ## Renaming files or directories in the working copy
-SVN: svn move foo.cs bar.cs
-git: git mv foo.cs bar.cs
+* SVN: svn move foo.cs bar.cs<br
+* git: git mv foo.cs bar.cs
 
 ## Copying files or directories in the working copy
-SVN: svn copy foo.cs bar.cs
-git:
-* Step 1, copy the file the way you normally would (ex: cp foo.cs bar.cs)
-* Step 2, add the copy: git add bar.cs
+* SVN: svn copy foo.cs bar.cs
+* git:
+    * Step 1, copy the file the way you normally would (ex: cp foo.cs bar.cs)
+    * Step 2, add the copy: git add bar.cs
 
 ## Deleting files or directories from the working copy
-SVN: svn delete foo.cs
-git: git rm foo.cs
+* SVN: svn delete foo.cs
+* git: git rm foo.cs
 
 # Committing changes
-
-SVN: svn commit -m "My Descriptive Log Message"
-git: 
-* Step 1, commit to local private repository:  git commit -a -m "My Descriptive Log Message"
-* Step 2, push changes from local private repository to shared repository:  git push
+* SVN: svn commit -m "My Descriptive Log Message"
+* git: 
+    * Step 1, commit to local private repository:  git commit -a -m "My Descriptive Log Message"
+    * Step 2, push changes from local private repository to shared repository:  git push
 
 As mentioned earlier, git allows a developer to commit multiple changes to the local private repository before pushing changes to the shared repository:
-Make change 1
-git commit -a -m "change 1"
-Make change 2
-git commit -a -m "change 2"
-git push
+1. Make change 1
+1. git commit -a -m "change 1"
+1. Make change 2
+1. git commit -a -m "change 2"
+1. git push
 
 
 
