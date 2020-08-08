@@ -23,7 +23,7 @@ TBD
 # Creating a working copy
 
 * SVN:  svn checkout https://svn.example.com/repos/MyRepo/MyProject/trunk MyWorkingCopy
-* git:  git clone https://svn.example.com/repos/MyRepo/MyProject -b master MyWorkingCopy
+* git:  git clone https://git.example.com/repos/MyRepo/MyProject -b master MyWorkingCopy
 
 The "git clone" command will create both a private repository and a working copy for the developer. In git, the primary development branch is normally called "master" rather than "trunk". (Note: some git repositories may choose a name other than "master" for the primary development branch).
 
